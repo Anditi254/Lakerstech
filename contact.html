@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaSpace | Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Nova<span>Space.</span></a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto gap-lg-4">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-purple ms-lg-4">Get Started</a>
+        </div>
+    </div>
+</nav>
+
+<section class="page-header">
+    <div class="container text-center">
+        <span class="small-tag">GET IN TOUCH</span>
+        <h1>Let's <span>Connect.</span></h1>
+        <p>We would love to hear about your next big idea.</p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <span class="small-tag">CONTACT INFORMATION</span>
+                <h2>Let's start a <span>conversation.</span></h2>
+                <p class="text-secondary mt-3">
+                    Have a question or project in mind? Reach out to us.
+                </p>
+
+                <div class="contact-info mt-4">
+                    <h5>✉ Email</h5>
+                    <p>hello@novaspace.com</p>
+
+                    <h5>☎ Phone</h5>
+                    <p>+254 700 000 000</p>
+
+                    <h5>⌖ Location</h5>
+                    <p>Nairobi, Kenya</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-card">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-control" placeholder="Message subject" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Your Message</label>
+                            <textarea class="form-control" rows="5" placeholder="Write your message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-purple w-100">Send Message</button>
+                    </form>
+                    <p id="successMessage" class="text-success mt-3"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4>Nova<span>Space.</span></h4>
+        <p>© 2026 NovaSpace. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("successMessage").textContent =
+        "Thank you! Your message has been received (demo only).";
+    this.reset();
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
